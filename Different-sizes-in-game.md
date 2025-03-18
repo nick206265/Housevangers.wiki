@@ -1,6 +1,7 @@
 
 from 
 https://www.youtube.com/watch?v=UHk__CWdymA&list=PL-AfSpdu5KiWAgiYXqIh4sNYxoV8BiGBC&index=12
+
 В game.lst найти строчку
 Name  resource/m3d/animated/a1.a3d
 под ней будет строчка с параметром Size. Как раз его и нужно увеличить, значение должно быть целочисленное.
