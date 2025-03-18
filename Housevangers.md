@@ -2,8 +2,9 @@
 
 common.prm
 
-strong_ground_collision_threshould:		2000.
-strong_double_collision_threshould:		2000.
+`strong_ground_collision_threshould:		2000.`
+
+`strong_double_collision_threshould:		2000.`
 
 ### second level
 
